@@ -9,4 +9,13 @@
     <packageUrl regex="true">^pkg:maven/org\.springframework\.boot/spring\-boot\-devtools@.*$</packageUrl>
     <vulnerabilityName>CVE-2022-31691</vulnerabilityName>
   </suppress>
+  <suppress until="2027-03-01Z">
+    <notes><![CDATA[
+    CVE-2026-144292 (fixed in DOMPurify 3.5.0) needs sanitize() with SAFE_FOR_TEMPLATES and nested
+    form elements. swagger-ui 5.35.1's only sanitize() call never sets SAFE_FOR_TEMPLATES and forbids
+    <form>. No swagger-ui release bundles DOMPurify 3.5 yet; this expires so it's re-checked.
+    ]]></notes>
+    <packageUrl regex="true">^pkg:javascript/DOMPurify@3\.4\.17$</packageUrl>
+    <vulnerabilityName>CVE-2026-144292</vulnerabilityName>
+  </suppress>
 </suppressions>
