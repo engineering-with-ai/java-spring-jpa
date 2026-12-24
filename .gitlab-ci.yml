@@ -10,7 +10,6 @@ stages:
 check:
   stage: check
   before_script:
-    - export JAVA_HOME=/usr/lib/jvm/java-21-openjdk-amd64
     - |
       test -x "$JAVA_HOME/bin/javac" || { echo "openjdk-21-jdk missing on runner — run tooling-playbooks gitlab-runner-setup"; exit 1; }
     - |
